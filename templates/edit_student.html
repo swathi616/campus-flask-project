@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Edit Student</h2>
+<form method="POST" class="form">
+  <label>Student Name</label>
+  <input name="student_name" value="{{ student.student_name }}" required>
+
+  <label>Roll No</label>
+  <input name="roll_no" value="{{ student.roll_no }}" required>
+
+  <label>Branch</label>
+  <input name="branch" value="{{ student.branch }}" required>
+
+  <label>Year</label>
+  <input name="year" type="number" min="1" max="5" value="{{ student.year }}" required>
+
+  <button type="submit">Update</button>
+</form>
+{% endblock %}
